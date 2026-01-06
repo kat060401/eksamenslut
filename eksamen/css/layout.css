@@ -1,0 +1,346 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem 2rem;
+  border-bottom: #000 solid 1px;
+}
+.hero {
+  background: #6f675c;
+  display: flex;
+  gap: 4rem;
+  color: white;
+  padding: 4rem;
+  border-top-left-radius: 250px;
+  margin-left: 5em;
+}
+
+.billede {
+  width: 300px;
+  height: 400px;
+  border-radius: 200px 200px 0 0;
+}
+
+.subtitle {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+}
+
+.hero-right h1 {
+  font-size: clamp(2rem, 6vw, 5rem);
+}
+
+.script {
+  font-family: "Tangerine", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 4em;
+  margin-top: 2em;
+}
+
+.tag {
+  display: inline-block;
+  background: #e8e2d2;
+  color: #000;
+  padding: 1em;
+  border-radius: 15px;
+  margin-top: 1rem;
+}
+
+.content {
+  border-top: 2px solid #000;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+/* strejen */
+.journey {
+  padding: 3rem;
+  border-right: 2px solid #000;
+}
+
+.journey h2 {
+  font-family: cursive;
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+
+.accordion {
+  text-align: left;
+  padding: 1rem 0;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.cta {
+  display: inline-block;
+  margin-top: 2rem;
+  background: #6f675c;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  border-radius: 25px;
+  text-decoration: none;
+  margin-bottom: 2em;
+}
+.cta:hover {
+  background-color: #37332c;
+}
+.image {
+  padding: 3rem;
+  align-self: center;
+}
+
+.image img {
+  width: 100%;
+  display: block;
+  border-radius: 1em;
+  border: #6f675c solid 10px;
+}
+.kontakt {
+  line-height: 2em;
+  letter-spacing: 2px;
+}
+
+.accordion .contentBx {
+  line-height: 2em;
+}
+.accordion .contentBx .label {
+  cursor: pointer;
+  margin: 1em;
+  position: relative;
+}
+
+.accordion .contentBx .label::before {
+  content: "+";
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  font-size: 1.5rem;
+}
+.accordion .contentBx.active .label::before {
+  content: "-";
+}
+.accordion .contentBx .content {
+  height: 0;
+  overflow: hidden;
+  transition: 0.5s;
+  text-align: left;
+}
+.accordion .contentBx.active .content {
+  height: auto;
+}
+.tekstlabel {
+  background-color: #d4cfc2;
+  padding: 2em;
+  width: 25em;
+}
+
+nav a {
+  background-color: #6f675c;
+  display: inline-block;
+  padding: 1em;
+  border-radius: 1em;
+  display: inline-block;
+  color: whitesmoke;
+  text-decoration: none;
+}
+nav a:hover {
+  background-color: #2b2b2b;
+}
+.logo img {
+  max-width: 100px;
+  margin-bottom: -20px;
+  margin-top: -20px;
+}
+@media (max-width: 800px) {
+  h1 {
+    font-family: "Abril Fatface";
+    font-weight: 200;
+    font-style: normal;
+  }
+  h2 {
+    font-family: "Tangerine", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  .h11 {
+    font-family: "Abril Fatface";
+    font-weight: 200;
+    font-style: normal;
+  }
+
+  body {
+    font-family: Georgia, serif;
+    background: #e8e2d2;
+    color: #2b2b2b;
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 2rem;
+  }
+
+  nav a {
+    margin-left: 1.5rem;
+    text-decoration: underline;
+    color: #000;
+  }
+  nav a:hover {
+    color: #6f675c;
+  }
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    background: #6f675c;
+    color: white;
+    padding: 6rem;
+    border-top-left-radius: 250px;
+    margin-left: 2em;
+  }
+
+  .hero-right {
+    max-width: 500px;
+    overflow: hidden;
+  }
+  .hero-right h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
+    overflow-wrap: break-word;
+    margin: 1rem 0;
+  }
+  .billede {
+    background: #ddd;
+    border-radius: 200px 200px 0 0;
+    max-width: 100px;
+  }
+  .hero-left img {
+    height: auto;
+    min-width: 200px;
+  }
+
+  .subtitle {
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 10px;
+    overflow-wrap: break-word;
+    margin: 1rem 0;
+  }
+
+  .script {
+    font-size: 3em;
+    font-family: "Tangerine", cursive;
+    margin-top: 1em;
+  }
+
+  .tag {
+    display: inline-block;
+    background: #e8e2d2;
+    color: #000;
+    border-radius: 20px;
+    margin-top: 1rem;
+  }
+
+  .content {
+    border-top: 2px solid #000;
+    display: block;
+    text-align: center;
+  }
+
+  .cta {
+    display: inline-block;
+    margin-top: 4rem;
+    background: #6f675c;
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+  }
+
+  .cta:hover {
+    background-color: #37332c;
+  }
+
+  .image {
+    padding: 2em;
+    max-width: 70%;
+    margin: 0 auto;
+    margin-bottom: 5em;
+  }
+
+  .image img {
+    width: 100%;
+    border-radius: 1em;
+    border: #6f675c solid 10px;
+  }
+
+  footer {
+    background: #6f675c;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem;
+    font-family: "Times New Roman", Times, serif;
+  }
+  .kontakt {
+    line-height: 2em;
+    letter-spacing: 2px;
+  }
+
+  .accordion {
+    cursor: pointer;
+    line-height: 4em;
+  }
+  .accordion .contentBx {
+    line-height: 2em;
+  }
+  .accordion .contentBx .label {
+    cursor: pointer;
+    margin: 1em;
+    position: relative;
+  }
+
+  .accordion .contentBx .label::before {
+    content: "+";
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    font-size: 1.5rem;
+  }
+  .accordion .contentBx.active .label::before {
+    content: "-";
+  }
+  .accordion .contentBx .content {
+    transition: 0.5s;
+    text-align: left;
+  }
+  .accordion .contentBx.active .content {
+    height: 300px;
+    padding: 10px;
+  }
+  .tekstlabel {
+    background-color: #d4cfc2;
+    padding: 2em;
+  }
+
+  nav a {
+    background-color: #6f675c;
+    display: inline-block;
+    padding: 1em;
+    border-radius: 1em;
+    display: inline-block;
+    color: whitesmoke;
+    text-decoration: none;
+  }
+  nav a:hover {
+    background-color: #2b2b2b;
+  }
+  .logo img {
+    max-width: 100px;
+  }
+}

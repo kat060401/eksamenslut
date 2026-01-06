@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h2 {
+  font-family: "Tangerine", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 3em;
+}
+body {
+  font-family: Georgia, serif;
+  background: #e8e2d2;
+  color: #2b2b2b;
+}
+main {
+  margin-left: 2em;
+}
+h1 {
+  font-family: "Abril Fatface";
+  font-weight: 200;
+}
+p {
+  font-family: "Times New Roman", Times, serif;
+  line-height: 1.5;
+  margin-top: 2em;
+}
+img {
+  border-radius: 1em;
+}
+
+nav a {
+  margin-left: 1.5rem;
+}
+
+footer {
+  background: #6f675c;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+}
+
+.knap {
+  display: inline-block;
+  background-color: #6f675c;
+  color: white;
+  padding: 1em 2em;
+  border-radius: 1em;
+  text-decoration: none;
+  border: none;
+  margin-top: 2rem;
+  margin-bottom: 2em;
+}
+.overskrift {
+  display: flex;
+  margin-top: 2em;
+  place-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.burger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* cirklen */
+#theme-switch {
+  height: 50px;
+  width: 50px;
+  margin: 1em;
+  border-radius: 50%;
+  background-color: #6f675c;
+}
+
+/* ikonerne */
+#theme-switch span {
+  font-size: 30px;
+}
+
+#theme-switch span:last-child {
+  display: none;
+}
+.darkmode #theme-switch span:first-child {
+  display: none;
+}
+
+.darkmode #theme-switch span:last-child {
+  display: block;
+}
+
+@media (max-width: 800px) {
+  .burger {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 80px;
+    right: 0;
+    background-color: white;
+    padding: 1em;
+    text-align: center;
+  }
+
+  nav a {
+    border-bottom: 1px solid #ddd;
+  }
+
+  nav.active {
+    display: flex;
+  }
+}
+body.darkmode {
+  background: #3a3838;
+  color: #f1f1f1;
+}
+
+body.darkmode .logo img {
+  filter: brightness(5);
+}
+body.darkmode .header {
+  color: #b17a7a;
+  background-color: #3d3d3d;
+}
+
+body.darkmode .hero {
+  background: #686565;
+}
+
+/* Bokse / labels */
+body.darkmode .tag,
+body.darkmode .tekstlabel {
+  background: #b17a7a;
+  color: #f1f1f1;
+}
+
+body.darkmode .cta,
+body.darkmode .btn,
+body.darkmode .knap,
+body.darkmode .links,
+body.darkmode .cta1,
+body.darkmode .foldudknap,
+body.darkmode nav a {
+  background: #b17a7a;
+  color: #fff;
+}
+
+body.darkmode nav a:hover,
+body.darkmode .cta:hover,
+body.darkmode .foldudknap:hover {
+  background: #666;
+}
+
+/* Billeder med kant */
+body.darkmode .image img {
+  border-color: #555;
+}
+
+body.darkmode footer {
+  background: #2e2d2d;
+  color: #eee;
+}

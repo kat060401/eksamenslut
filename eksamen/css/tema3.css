@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+}
+.forstedel {
+  background-color: #6f675c;
+  border-top-left-radius: 7em;
+  color: whitesmoke;
+  padding: 3em;
+  margin-top: 2em;
+  margin-right: 2em;
+  margin-bottom: 5em;
+  padding-bottom: 0.5em;
+}
+.billeder {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  padding-bottom: 5em;
+  margin-right: 2em;
+
+  border-top-left-radius: 7em;
+}
+.img {
+  width: 150px;
+  height: auto;
+  margin-top: 7em;
+  border: #e8e2d2 5px solid;
+}
+
+.del2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-left: 2em;
+  text-align: center;
+  margin-right: 2em;
+}
+.img2 {
+  max-width: 70%;
+  margin-top: -2em;
+  grid-column: 2;
+  margin-left: 5em;
+  border: #6f675c solid 5px;
+}
+.tekst {
+  grid-column: 1;
+}
+.sidstedel {
+  margin-top: 5em;
+  background-color: #6f675c;
+  color: white;
+  margin-right: 1em;
+  margin-bottom: 2em;
+  padding: 2em;
+  border-top-right-radius: 7em;
+  padding-bottom: 5em;
+}
+
+.rejseguide {
+  font-size: 40px;
+}
+
+.links {
+  background-color: #6f675c;
+  width: fit-content;
+  padding: 1em;
+  border-radius: 1em;
+  color: whitesmoke;
+  margin-bottom: 2em;
+  text-decoration: none;
+}
+.links:hover {
+  color: rgb(132, 150, 189);
+}
+.papir {
+  transform: rotate(90deg);
+  margin: 0 auto;
+  max-width: 200px;
+  border: #e8e2d2 5px solid;
+}
+.papir1 {
+  display: flex;
+  margin-top: 2em;
+}
+@media (max-width: 800px) {
+  * {
+    margin: 0;
+  }
+  .del2 {
+    display: block;
+  }
+  .billeder {
+    gap: 1px;
+    justify-content: center;
+    background-color: #6f675c;
+    padding-left: 2em;
+    border-top-left-radius: 7em;
+  }
+  .img {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+  }
+
+  .img2 {
+    max-width: 50%;
+    margin: 0 auto;
+    margin-top: 2em;
+    margin-bottom: 2em;
+  }
+}

@@ -1,0 +1,116 @@
+.proces {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #6f675c;
+  color: whitesmoke;
+  margin-top: 3em;
+  padding: 2em;
+  margin-left: -2em;
+  margin-bottom: 3em;
+  text-align: center;
+  border-top-left-radius: 150px;
+}
+h1 {
+  font-size: 45px;
+}
+.billede1 {
+  max-width: 60%;
+  margin-top: 3em;
+  margin-left: 7em;
+  margin-bottom: 3em;
+}
+
+.billeder {
+  max-width: 20%;
+  border: #6f675c 5px solid;
+}
+.sidstebilleder {
+  margin-bottom: 2em;
+  margin-top: 2em;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.forstedel {
+  margin-top: 2em;
+  margin-left: 2em;
+  margin-right: 2em;
+}
+.cta1 {
+  background-color: #6f675c;
+  border: none;
+  border-radius: 1em;
+  padding: 1em;
+  margin: 1em;
+  margin-top: 5em;
+  text-decoration: none;
+  color: whitesmoke;
+  width: fit-content;
+  margin-left: 4em;
+}
+.cta1:hover {
+  color: blue;
+}
+.img {
+  max-width: 20em;
+  display: flex;
+  justify-content: center;
+  border: #6f675c 5px solid;
+}
+.img2 {
+  max-width: 20em;
+  display: flex;
+  justify-content: center;
+  border: #6f675c 5px solid;
+}
+.imgrow {
+  display: flex;
+  justify-content: center;
+  margin-top: 4em;
+  margin-bottom: 4em;
+  gap: 2em;
+}
+@media (max-width: 800px) {
+  .proces {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #6f675c;
+    color: whitesmoke;
+    margin-top: 3em;
+    padding: 2em;
+    margin-left: -2em;
+    margin-bottom: 3em;
+    text-align: center;
+    border-top-left-radius: 150px;
+  }
+  .billede1 {
+    max-width: 100%;
+    margin-top: 10em;
+    margin-left: 1em;
+    margin-bottom: 3em;
+  }
+
+  .billeder {
+    max-width: 60%;
+  }
+  .sidstebilleder {
+    margin-bottom: 4em;
+    margin-top: 4em;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    justify-items: center;
+  }
+  .forstedel {
+    margin-top: 2em;
+  }
+  .imgrow {
+    display: block;
+    margin-top: 4em;
+    margin-bottom: 4em;
+  }
+  .img2 {
+    margin-left: 10em;
+    margin-top: 2em;
+  }
+}
